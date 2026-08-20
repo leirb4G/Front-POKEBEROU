@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu Principal - Emerald Edition</title>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    
+  
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="game-boy">
+    <div class="menu-screen index-menu-screen">
+        
+        <div class="logo-container">
+            <h1>POKÉMON<br>ARENA WEB</h1>
+        </div>
+
+        <div class="main-menu-grid">
+            <button class="action-btn btn-menu" onclick="navegar('criar-time.html')">CRIAR TIME</button>
+            <button class="action-btn btn-menu" onclick="navegar('selecionar-time.html')">SELECIONAR TIME</button>
+            <button class="action-btn btn-menu" onclick="navegar('combate.html')">IR PARA ARENA</button>
+        </div>
+
+    </div>
+
+    <div class="controls">
+        <div class="msg-box" id="messageBox">Bem-vindo à Arena! O que deseja fazer?</div>
+        
+        
+        <button class="action-btn btn-init" id="btnSync" onclick="iniciarSincronizacao()">
+            SINCRONIZAR POKÉMONS
+        </button>
+    </div>
+</div>
+
+
+<script src="app.js"></script>
+</body>
+</html>

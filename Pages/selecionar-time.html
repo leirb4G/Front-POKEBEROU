@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selecionar Time - Emerald Edition</title>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="game-boy">
+    <div class="menu-screen">
+        <h2 class="menu-title">ESCOLHA SEU TIME</h2>
+        <div class="team-list" id="teamContainer"></div>
+        <button class="action-btn btn-new-team" style="width: 100%;" onclick="novoTime()">+ CRIAR NOVO TIME</button>
+    </div>
+
+    <div class="controls">
+        <div class="msg-box" id="messageBox">Buscando times salvos...</div>
+    </div>
+</div>
+
+<script src="app.js"></script>
+<script>
+    window.onload = carregarTelaSelecionarTime;
+</script>
+</body>
+</html>

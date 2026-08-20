@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Batalha Pokémon - Emerald Edition</title>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="game-boy">
+    <div id="switchMenu">
+        <h2 style="font-size: 14px; margin-top:0;">P K M N  PARTY</h2>
+        <div id="switchList"></div>
+        <div class="btn-cancel" id="btnCancelSwitch" onclick="fecharMenuTroca()">CANCELAR</div>
+    </div>
+
+    <div class="arena-screen">
+        <div class="base-enemy"></div>
+        <div class="base-player"></div>
+
+        <div class="status-box status-box-enemy">
+            <h3 id="enemyName">???</h3>
+            <div class="hp-bar-container">
+                <span class="hp-label">HP</span>
+                <div class="hp-bar-bg"><div class="hp-bar-fill" id="enemyHpBar"></div></div>
+            </div>
+        </div>
+        <div class="pokemon-container enemy-side">
+            <img id="enemyImg" src="" alt="Enemy">
+        </div>
+
+        <div class="status-box status-box-player">
+            <h3 id="playerName">???</h3>
+            <div class="hp-bar-container">
+                <span class="hp-label">HP</span>
+                <div class="hp-bar-bg"><div class="hp-bar-fill" id="playerHpBar"></div></div>
+            </div>
+            <div class="hp-text" id="playerHpText">0/0</div>
+        </div>
+        <div class="pokemon-container player-side">
+            <img id="playerImg" src="" alt="Player">
+        </div>
+    </div>
+
+    <div class="controls">
+        <div class="msg-box" id="messageBox">Carregando batalha...</div>
+        
+        <div class="panel-bottom">
+            <div class="moves-grid" id="movesContainer"></div>
+            <div class="util-grid">
+                <button class="action-btn util-btn" id="btnTrocar" onclick="abrirMenuTroca()">PKMN</button>
+                <button class="action-btn util-btn" onclick="fugir()">FUGIR</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="app.js"></script>
+<script>
+    window.onload = carregarTelaCombate;
+</script>
+</body>
+</html>
